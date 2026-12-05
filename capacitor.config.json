@@ -1,0 +1,6 @@
+{
+  "appId": "com.daniel.socialhub",
+  "appName": "Daniel Social Hub",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}

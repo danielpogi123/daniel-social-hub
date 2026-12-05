@@ -1,0 +1,13 @@
+{
+  "name": "Daniel Social Hub",
+  "short_name": "Daniel Hub",
+  "description": "Connect, share, and discover with Daniel Social Hub.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e14",
+  "theme_color": "#10131b",
+  "icons": [
+    {"src":"./assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
