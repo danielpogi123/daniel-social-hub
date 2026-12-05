@@ -4,3 +4,4 @@
 export const SUPABASE_URL = "https://gwyyqwbdamvgjnxzfbvx.supabase.co";
 export const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_VjjWquPIb9iwpxx-tIZPHw_GgCRw92m";
 
+
